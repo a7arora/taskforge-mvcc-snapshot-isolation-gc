@@ -1,0 +1,9 @@
+Complete archive SHA-256 (after concatenating the five release parts):
+d956d61b9b308cb28f559d9dfbf4ebabbd2318faa3daa2542948e372eeb72b24  taskforge-mvcc-snapshot-isolation-gc.tar.gz
+
+Release part SHA-256:
+76fd2d9a4e2de0bf52acf936dbe87d083249d5f57c290b192405719c32fcfe8a  taskforge-run-part-aa
+fd39e0b4289b6fe0678b785594259322d4bdefa12e78ef5c0f0191c54d0564b1  taskforge-run-part-ab
+16015b43e1d6b1c9b7bf2c7c44ac51126d588be8cfbde9716f0e849279a23d99  taskforge-run-part-ac
+08cd601e6feb6e0a238f10a5c20ab9e6f5b286227bd02dfefcca5792d6cec802  taskforge-run-part-ad
+938d5c7280260948e33cf4a330737b459aa5f8ee94a6e39ca1c131cbe037c878  taskforge-run-part-ae
